@@ -30,27 +30,35 @@ export const selectedProjects: Project[] = [
     description:
       "A from-scratch implementation of token-level constrained generation for language models. Exploring how finite automata, incremental parsing and token masking can control language model output.",
     meta: "2025–2026 · Python",
-    links: [{ label: "GitHub" }, { label: "Article" }],
+    links: [
+      { label: "GitHub", href: "https://github.com/cgnito/tcd" },
+      { label: "Article" },
+    ],
   },
   {
     name: "Ṣilẹti",
     description:
       "A multi-tenant school financial platform built around tuition collection, payment reconciliation and a WhatsApp-based assistant for parents.",
     meta: "Hackathon project · Python · FastAPI",
-    links: [{ label: "GitHub" }],
+    links: [{ label: "GitHub", href: "https://github.com/cgnito/sileti" }],
   },
   {
     name: "HTTP Server from Scratch",
     description:
       "A small HTTP/1.1 server built using raw Python sockets. A project to understand TCP, HTTP parsing, request handling and the abstractions behind web frameworks.",
     meta: "2026 · Python",
-    links: [{ label: "GitHub" }],
+    links: [{ label: "GitHub", href: "https://github.com/cgnito/server" }],
   },
   {
     name: "Tweet Semantic Search",
     description:
       "A semantic search engine for Twitter archives using vector embeddings and Pinecone. Search through tweets by meaning rather than exact keywords.",
     meta: "Python · FastAPI · Next.js · Pinecone",
-    links: [{ label: "GitHub" }],
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/cgnito/semantic-search-engine",
+      },
+    ],
   },
 ];
