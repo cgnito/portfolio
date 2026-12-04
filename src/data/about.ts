@@ -4,38 +4,42 @@ export type AboutSection = {
   paragraphs: string[];
 };
 
+export type AboutGoals = {
+  heading: string;
+  items: string[];
+};
+
 export const aboutPage = {
   label: "ABOUT / 03",
-  heading: "A little about me.",
+  heading: "My name is Abdulrahmon.",
   introduction: [
-    "I'm Ayo, an Electronics and Computer Engineering student at Lagos State University, Nigeria.",
-    "I like learning. A lot. I'm the kind of person who gets curious about something and wants to understand how it works, what happens underneath, and whether I can build it myself.",
-    "That curiosity is a big part of why I enjoy engineering. I'm interested in backend development, systems, AI infrastructure, and computers in general. I like building things from scratch, experimenting with ideas, and learning by doing. Some of my projects start with a genuine question, others start with a random thought that refuses to leave my head.",
+    "I'm an Electronics and Computer Engineering student.",
+    "I really love engineering, building things, and understanding how things work. I'm naturally curious, and I enjoy learning about the things that interest me, experimenting with ideas, and figuring things out for myself.",
+    "I'm interested in being at the forefront of technology. I want to contribute to its advancement through engineering, research, and building things that can make human life better. I'm particularly interested in the intersection of backend engineering, systems, and AI.",
   ],
   sections: [
     {
-      id: "beyond-engineering",
-      heading: "Beyond engineering",
+      id: "outside-engineering",
+      heading: "Outside engineering",
       paragraphs: [
-        "But I don't want everything I do to revolve around engineering.",
-        "I enjoy writing, exploring ideas, making things, and expressing myself creatively. I've been getting back into drawing and exploring visual storytelling too. Sometimes I just want to make something because I find it interesting, not because it solves a technical problem or adds something to my résumé.",
-        "I also enjoy football, movies, humour, and the little random things that make everyday life interesting.",
-      ],
-    },
-    {
-      id: "a-thought-i-keep-coming-back-to",
-      heading: "A thought I keep coming back to",
-      paragraphs: [
-        "I have a lot of interests and probably more ideas than I can keep up with. I'm still figuring things out, and I like that. I want to keep learning, keep exploring, and most importantly, enjoy the things I choose to spend my time doing.",
-        "I don't want to be so focused on what comes next that I forget to enjoy what I'm doing right now.",
+        "There's more to me than engineering. I love music and football, I enjoy working out, and I value spending time with people. I especially enjoy meaningful conversations and getting to know how other people think.",
+        "I've also been trying to explore art more. It's a side of myself I've neglected for a while, and I want to make more room for creativity and expression. I don't want my entire life to revolve around engineering. I want to keep exploring different interests and enjoy the process of becoming a more well-rounded person.",
       ],
     },
   ],
-  closing: "Still learning. Still making things. Still figuring it out.",
+  goals: {
+    heading: "A few things I hope to do in 2027.",
+    items: [
+      "Get the opportunity to work at an ambitious startup, ideally a YC-backed company working on AI engineering or related technology.",
+      "Organise 12 tech outreach visits during the year, starting with primary and secondary schools around the Epe community, to introduce younger students to technology and engineering.",
+      "Make more room for personal growth, meaningful relationships, and the people who matter to me.",
+      "Explore art and creative expression more intentionally, instead of continually putting that side of myself aside.",
+    ],
+  },
 } satisfies {
   label: string;
   heading: string;
   introduction: string[];
   sections: AboutSection[];
-  closing: string;
+  goals: AboutGoals;
 };

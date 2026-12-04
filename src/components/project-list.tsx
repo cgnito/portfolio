@@ -37,6 +37,8 @@ export function ProjectList({
                     {link.href ? (
                       <a
                         href={link.href}
+                        target={link.newTab ? "_blank" : undefined}
+                        rel={link.newTab ? "noopener noreferrer" : undefined}
                         className="underline decoration-border underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
                       >
                         {link.label}

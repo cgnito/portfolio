@@ -1,6 +1,7 @@
 export type ProjectLink = {
   label: string;
   href?: string;
+  newTab?: boolean;
 };
 
 export type Project = {
@@ -33,6 +34,11 @@ export const selectedProjects: Project[] = [
     links: [
       { label: "GitHub", href: "https://github.com/cgnito/tcd" },
       { label: "Article" },
+      {
+        label: "Read the announcement on X",
+        href: "https://x.com/ayoseed/status/2126332034671071432",
+        newTab: true,
+      },
     ],
   },
   {

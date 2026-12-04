@@ -45,9 +45,19 @@ export default function AboutPage() {
             </section>
           ))}
 
-          <p className="mt-12 border-t border-border pt-8 font-serif text-2xl leading-snug sm:mt-16 sm:pt-10 sm:text-3xl">
-            {aboutPage.closing}
-          </p>
+          <section
+            aria-labelledby="goals-heading"
+            className="mt-12 border-t border-border pt-8 sm:mt-16 sm:pt-10"
+          >
+            <h2 id="goals-heading" className="text-2xl sm:text-3xl">
+              {aboutPage.goals.heading}
+            </h2>
+            <ol className="mt-5 list-decimal space-y-4 pl-6 text-base leading-relaxed marker:font-mono marker:text-xs marker:text-muted sm:mt-6 sm:text-lg">
+              {aboutPage.goals.items.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ol>
+          </section>
         </div>
       </article>
     </PageContainer>
