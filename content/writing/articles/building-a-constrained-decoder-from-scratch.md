@@ -85,7 +85,7 @@ For a vocabulary of `V` tokens, the model produces a vector of logits:
 
 These logits are converted into probabilities, usually through softmax:
 
-`P(tokenᵢ) = exp(zᵢ) / Σⱼ exp(zⱼ)`
+`P(xᵢ) = e^zᵢ / Σⱼ e^zⱼ`
 
 A token is then sampled from that distribution and appended to the sequence. The process repeats.
 
