@@ -44,7 +44,7 @@ export const selectedProjects: Project[] = [
     ],
   },
   {
-    name: "Freebie — A CLI AI Coding Agent",
+    name: "Freebie",
     description:
       "A toy AI coding agent that runs in the terminal. Built to explore how tools like Cursor and Claude Code work under the hood, using an LLM to read and write files, run scripts and complete tasks through tool calling.",
     meta: "Python · Gemini · OpenRouter",
@@ -61,7 +61,7 @@ export const selectedProjects: Project[] = [
     name: "HTTP Server from Scratch",
     description:
       "A small HTTP/1.1 server built using raw Python sockets. A project to understand TCP, HTTP parsing, request handling and the abstractions behind web frameworks.",
-    meta: "2026 · Python",
+    meta: "2026 · Python · Raw sockets",
     links: [{ label: "GitHub", href: "https://github.com/cgnito/server" }],
   },
   {
