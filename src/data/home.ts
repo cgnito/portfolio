@@ -18,6 +18,7 @@ export const homePortrait = {
   width: 1920,
   height: 1984,
   caption: "Five-year-old Ayo",
+  ageIntro: "I've been on this earth for...",
 };
 
 export const homeSocialLinks: HomeSocialLink[] = [

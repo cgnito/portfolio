@@ -27,7 +27,10 @@ export default function Home() {
                 <p className="font-serif text-lg leading-tight text-foreground/80 sm:text-xl">
                   {homePortrait.caption}
                 </p>
-                <LiveAge className="mt-1 font-mono text-[0.68rem] leading-relaxed tracking-[0.02em] text-muted sm:text-xs" />
+                <p className="mt-3 font-serif text-sm italic leading-snug text-muted sm:text-base">
+                  {homePortrait.ageIntro}
+                </p>
+                <LiveAge className="mt-1 font-mono text-sm leading-relaxed tracking-[0.01em] text-foreground/85 sm:text-base" />
               </figcaption>
             </figure>
 
