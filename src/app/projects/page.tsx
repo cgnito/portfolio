@@ -32,10 +32,7 @@ export default function ProjectsPage() {
             </a>
           </p>
         </header>
-        <ProjectList
-          projects={selectedProjects}
-          showUnlinkedLabels={false}
-        />
+        <ProjectList projects={selectedProjects} />
         <p className="mt-8 font-mono text-xs sm:mt-10">
           <a
             href={projectsPage.moreProjects.href}

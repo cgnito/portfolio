@@ -1,7 +1,6 @@
 export type ProjectLink = {
   label: string;
   href?: string;
-  newTab?: boolean;
 };
 
 export type Project = {
@@ -38,13 +37,18 @@ export const selectedProjects: Project[] = [
     meta: "2025–2026 · Python",
     links: [
       { label: "GitHub", href: "https://github.com/cgnito/tcd" },
-      { label: "Article" },
       {
         label: "Read the announcement on X",
         href: "https://x.com/ayoseed/status/2126332034671071432",
-        newTab: true,
       },
     ],
+  },
+  {
+    name: "Freebie — A CLI AI Coding Agent",
+    description:
+      "A toy AI coding agent that runs in the terminal. Built to explore how tools like Cursor and Claude Code work under the hood, using an LLM to read and write files, run scripts and complete tasks through tool calling.",
+    meta: "Python · Gemini · OpenRouter",
+    links: [{ label: "GitHub", href: "https://github.com/cgnito/freebie" }],
   },
   {
     name: "Ṣilẹti",
@@ -61,7 +65,7 @@ export const selectedProjects: Project[] = [
     links: [{ label: "GitHub", href: "https://github.com/cgnito/server" }],
   },
   {
-    name: "Tweet Semantic Search",
+    name: "Tweetsio",
     description:
       "A semantic search engine for Twitter archives using vector embeddings and Pinecone. Search through tweets by meaning rather than exact keywords.",
     meta: "Python · FastAPI · Next.js · Pinecone",
