@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { LiveAge } from "@/components/live-age";
 import { PageContainer } from "@/components/page-container";
 import { HomeSocialLinks } from "@/components/home-social-links";
 import { homePortrait, introduction } from "@/data/home";
@@ -22,6 +23,12 @@ export default function Home() {
                 sizes="(min-width: 1024px) 320px, (min-width: 640px) 384px, 320px"
                 className="h-auto w-full"
               />
+              <figcaption className="mt-4 sm:mt-5">
+                <p className="font-serif text-lg leading-tight text-foreground/80 sm:text-xl">
+                  {homePortrait.caption}
+                </p>
+                <LiveAge className="mt-1 font-mono text-[0.68rem] leading-relaxed tracking-[0.02em] text-muted sm:text-xs" />
+              </figcaption>
             </figure>
 
             <div className="max-w-[var(--content-width)]">

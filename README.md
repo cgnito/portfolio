@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Abdulrahmon Adebayo — personal site
 
-## Getting Started
+A personal site for writing, projects, and notes. Built with Next.js, React,
+TypeScript, and Tailwind CSS.
 
-First, run the development server:
+## Getting started
+
+Install dependencies and start the development server:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Useful commands:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+npm start
+```
 
-## Learn More
+## Writing
 
-To learn more about Next.js, take a look at the following resources:
+Articles live in `content/writing/articles/` as Markdown files. The filename
+becomes the article slug:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```text
+content/writing/articles/designing-for-the-happy-path.md
+→ /writing/designing-for-the-happy-path
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Frontmatter
 
-## Deploy on Vercel
+Every article needs frontmatter at the top of the file:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```md
+---
+title: Designing for the happy path
+description: A short summary that appears in the writing list and page metadata.
+date: 2026-12-05
+published: true
+externalUrl: https://example.com/original-article
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Your article starts here.
+```
+
+Fields:
+
+- `title` — required, non-empty string.
+- `description` — required, non-empty string. Used in the writing list and
+  metadata.
+- `date` — required calendar date in `YYYY-MM-DD` format. Articles are sorted
+  newest first.
+- `published` — optional boolean, defaults to `false`. Only `true` articles are
+  listed, generated, and accessible.
+- `externalUrl` — optional full `http` or `https` URL. Use this when the piece
+  was originally published elsewhere. The site still renders the local Markdown
+  copy and shows a subtle link to the original.
+
+Article files are validated during the build. Invalid frontmatter, a missing
+field, or an invalid date will stop the build with an error that names the file.
+
+### Images
+
+Put article images in `content/writing/images/` and reference them from
+Markdown with an absolute path:
+
+```md
+![A useful description](/content/writing/images/example-image.jpg)
+```
+
+Nested folders are supported:
+
+```md
+![A useful description](/content/writing/images/posts/example-image.jpg)
+```
+
+Supported formats: AVIF, GIF, JPEG, PNG, SVG, and WebP.
+
+### Publishing
+
+1. Create a Markdown file in `content/writing/articles/`.
+2. Add the required frontmatter.
+3. Set `published: true` when the article is ready.
+4. Add any images under `content/writing/images/`.
+5. Run `npm run build` to validate the article and generate the static pages.
+
+Unpublished articles remain in the repository but are not listed or reachable
+from the site.

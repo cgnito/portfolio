@@ -17,6 +17,7 @@ export const homePortrait = {
   alt: "Ayo as a young child in a graduation gown",
   width: 1920,
   height: 1984,
+  caption: "Five-year-old Ayo",
 };
 
 export const homeSocialLinks: HomeSocialLink[] = [
@@ -25,3 +26,10 @@ export const homeSocialLinks: HomeSocialLink[] = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/ayoseed/" },
   { label: "Email", email: "abdulrahmon11052008@gmail.com" },
 ];
+
+export const homeSubstack = {
+  label: "Substack",
+  href: "https://substack.com/@ayoseed",
+  note: "Random thoughts, random writings, just me being me.",
+};
+

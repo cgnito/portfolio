@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { homeSocialLinks } from "@/data/home";
+import { homeSocialLinks, homeSubstack } from "@/data/home";
 
 type CopyStatus = "idle" | "copied" | "failed";
 
@@ -80,6 +80,19 @@ export function HomeSocialLinks({ className = "" }: HomeSocialLinksProps) {
           </li>
         ))}
       </ul>
+      <div className="mt-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+        <a
+          href={homeSubstack.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-serif text-base text-foreground underline decoration-accent/40 underline-offset-4 transition-colors hover:text-accent hover:decoration-accent sm:text-lg"
+        >
+          {homeSubstack.label}
+        </a>
+        <span className="text-xs leading-relaxed text-muted sm:text-sm">
+          {homeSubstack.note}
+        </span>
+      </div>
       <span role="status" aria-live="polite" className="sr-only">
         {statusMessage(copyStatus)}
       </span>

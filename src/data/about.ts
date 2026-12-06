@@ -11,9 +11,9 @@ export type AboutGoals = {
 
 export const aboutPage = {
   label: "ABOUT / 03",
-  heading: "My name is Abdulrahmon.",
+  heading: "My name is Ayo.",
   introduction: [
-    "I'm an Electronics and Computer Engineering student.",
+    "Hi, I'm Ayo, an Electronics and Computer Engineering student at Lagos State University, Nigeria.",
     "I really love engineering, building things, and understanding how things work. I'm naturally curious, and I enjoy learning about the things that interest me, experimenting with ideas, and figuring things out for myself.",
     "I'm interested in being at the forefront of technology. I want to contribute to its advancement through engineering, research, and building things that can make human life better. I'm particularly interested in the intersection of backend engineering, systems, and AI.",
   ],

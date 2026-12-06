@@ -1,7 +1,8 @@
-import type { WritingEntry } from "@/data/writing";
+import Link from "next/link";
+import type { WritingArticleSummary } from "@/lib/writing";
 
 type WritingListProps = {
-  entries: WritingEntry[];
+  entries: WritingArticleSummary[];
   className?: string;
 };
 
@@ -19,12 +20,12 @@ export function WritingList({ entries, className = "" }: WritingListProps) {
           <p className="mt-3 max-w-[var(--content-width)] text-[0.95rem] leading-relaxed sm:text-base">
             {entry.description}
           </p>
-          <a
+          <Link
             href={entry.href}
             className="mt-4 inline-block font-mono text-xs text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-foreground hover:decoration-border"
           >
             Read article →
-          </a>
+          </Link>
         </li>
       ))}
     </ul>

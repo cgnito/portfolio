@@ -1,10 +1,3 @@
-export type WritingEntry = {
-  title: string;
-  description: string;
-  publishedAt: string;
-  href: string;
-};
-
 export const writingSection = {
   title: "Writing",
   description:
@@ -23,5 +16,3 @@ export const writingPage = {
     description: "The first piece will appear when it's ready.",
   },
 };
-
-export const writingEntries: WritingEntry[] = [];

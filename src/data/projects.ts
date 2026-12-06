@@ -23,6 +23,11 @@ export const projectsPage = {
   heading: "Things I've built, experimented with, or spent time understanding.",
   introduction:
     "Most of these started with a question I wanted to answer or something I wanted to understand better.",
+  moreProjects: {
+    href: "https://github.com/cgnito",
+    topLabel: "Looking for more? Find more projects on GitHub.",
+    bottomLabel: "More projects on GitHub →",
+  },
 };
 
 export const selectedProjects: Project[] = [

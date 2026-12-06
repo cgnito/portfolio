@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
 import { PageContainer } from "@/components/page-container";
 import { WritingList } from "@/components/writing-list";
-import { writingEntries, writingPage } from "@/data/writing";
+import { writingPage } from "@/data/writing";
+import { getPublishedArticles } from "@/lib/writing";
 
 export const metadata: Metadata = {
   title: "Writing",
 };
 
 export default function WritingPage() {
+  const entries = getPublishedArticles();
+
   return (
     <PageContainer>
       <article className="pb-16 sm:pb-24">
@@ -23,8 +26,8 @@ export default function WritingPage() {
           </p>
         </header>
 
-        {writingEntries.length > 0 ? (
-          <WritingList entries={writingEntries} />
+        {entries.length > 0 ? (
+          <WritingList entries={entries} />
         ) : (
           <section
             aria-labelledby="writing-empty-heading"
