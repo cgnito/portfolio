@@ -1,11 +1,3 @@
-export const writingSection = {
-  title: "Writing",
-  description:
-    "Occasional technical articles, things I've learned, and thoughts on whatever happens to interest me.",
-  linkLabel: "Read my writing →",
-  href: "/writing",
-};
-
 export const writingPage = {
   label: "WRITING / 02",
   heading: "Some things I've written.",
