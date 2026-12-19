@@ -37,7 +37,7 @@ export const selectedProjects: Project[] = [
     meta: "2025–2026 · Python",
     links: [
         { label: "GitHub", href: "https://github.com/cgnito/tcd" },
-        { label: "Technical write-up + Video:", href: "tcd-web-sooty.vercel.app" },
+        { label: "Technical write-up + Video:", href: "https://tcd-web-sooty.vercel.app" },
       {
         label: "Watch the announcement on X",
         href: "https://x.com/ayoseed/status/2134389216196882897",
