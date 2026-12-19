@@ -1,5 +1,5 @@
 import type { Project } from "@/data/projects";
-import { isExternalHref } from "@/lib/links";
+import { isExternalHref, toAbsoluteHref } from "@/lib/links";
 
 type ProjectListProps = {
   projects: Project[];
@@ -23,14 +23,15 @@ export function ProjectList({ projects, className = "" }: ProjectListProps) {
           {project.links.length > 0 ? (
             <p className="mt-4 font-mono text-xs text-muted">
               {project.links.map((link, index) => {
-                const external = isExternalHref(link.href);
+                const href = toAbsoluteHref(link.href);
+                const external = isExternalHref(href);
 
                 return (
                   <span key={link.label}>
                     {index > 0 ? <span aria-hidden="true"> · </span> : null}
-                    {link.href ? (
+                    {href ? (
                       <a
-                        href={link.href}
+                        href={href}
                         target={external ? "_blank" : undefined}
                         rel={external ? "noopener noreferrer" : undefined}
                         className="underline decoration-border underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"

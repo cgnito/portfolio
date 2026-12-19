@@ -5,7 +5,7 @@ import Markdown from "react-markdown";
 import rehypeHighlight from "rehype-highlight";
 import remarkGfm from "remark-gfm";
 import { PageContainer } from "@/components/page-container";
-import { isExternalHref } from "@/lib/links";
+import { isExternalHref, toAbsoluteHref } from "@/lib/links";
 import {
   getPublishedArticleBySlug,
   getPublishedArticleSlugs,
@@ -94,7 +94,8 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
             remarkPlugins={[remarkGfm]}
             rehypePlugins={[rehypeHighlight]}
             components={{
-              a({ href, children, ...props }) {
+              a({ href: hrefProp, children, ...props }) {
+                const href = toAbsoluteHref(hrefProp);
                 const external = isExternalHref(href);
 
                 return (
