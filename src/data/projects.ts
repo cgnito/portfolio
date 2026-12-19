@@ -36,10 +36,11 @@ export const selectedProjects: Project[] = [
       "A from-scratch implementation of token-level constrained generation for language models. Exploring how finite automata, incremental parsing and token masking can control language model output.",
     meta: "2025–2026 · Python",
     links: [
-      { label: "GitHub", href: "https://github.com/cgnito/tcd" },
+        { label: "GitHub", href: "https://github.com/cgnito/tcd" },
+        { label: "Technical write-up + Video:", href: "tcd-web-sooty.vercel.app" },
       {
-        label: "Read the announcement on X",
-        href: "https://x.com/ayoseed/status/2126332034671071432",
+        label: "Watch the announcement on X",
+        href: "https://x.com/ayoseed/status/2134389216196882897",
       },
     ],
   },
